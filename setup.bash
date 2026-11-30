@@ -19,7 +19,9 @@ export PATH="$ROBOOS_PREFIX/bin${PATH:+:$PATH}"
 # Python
 PYTHON_VER=$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")' 2>/dev/null)
 if [ -n "$PYTHON_VER" ]; then
-    export PYTHONPATH="$ROBOOS_PREFIX/lib/python${PYTHON_VER}/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+    export PYTHONPATH="$ROBOOS_PREFIX/lib/python${PYTHON_VER}/site-packages:$ROBOOS_PREFIX/lib/python3/dist-packages${PYTHONPATH:+:$PYTHONPATH}"
+else
+    export PYTHONPATH="$ROBOOS_PREFIX/lib/python3/dist-packages${PYTHONPATH:+:$PYTHONPATH}"
 fi
 
 # AMENT: auto-source all package-level local_setup.bash under share/

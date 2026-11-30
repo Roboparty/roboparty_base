@@ -5,6 +5,7 @@ mkdir -p @INSTALL_PREFIX@/{lib,include,bin,share}
 
 PYTHON_VER=$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')
 mkdir -p "@INSTALL_PREFIX@/lib/python${PYTHON_VER}/site-packages"
+mkdir -p "@INSTALL_PREFIX@/lib/python3/dist-packages"
 
 # Publish the install prefix for scripts and systemd units.
 mkdir -p /etc/roboos
