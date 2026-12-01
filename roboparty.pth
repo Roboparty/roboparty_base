@@ -1,1 +1,1 @@
-import os, sys; sys.path.insert(0, (os.environ.get("ROBOOS_PREFIX") or "/opt/roboparty") + "/lib/python%d.%d/site-packages" % sys.version_info[:2])
+import os, sys; _p = os.environ.get("ROBOOS_PREFIX") or "/opt/roboparty"; sys.path[:0] = [_p + "/lib/python%d.%d/site-packages" % sys.version_info[:2], _p + "/lib/python3/dist-packages"]

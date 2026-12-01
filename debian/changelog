@@ -1,3 +1,11 @@
+roboparty-base (1.1.14-1) stable; urgency=medium
+
+  * Expose $ROBOOS_PREFIX/lib/python3/dist-packages in roboparty.pth,
+    setup.bash, and postinst so pure-Python packages (such as
+    roboparty_head) are importable directly.
+
+ -- ffrr <3157422574@qq.com>  Mon, 30 Nov 2026 18:30:00 +0800
+
 roboparty-base (1.1.13-1) stable; urgency=medium
 
   * Configure can_top as classic CAN 2.0 at 1 Mbps for the two-axis classic
